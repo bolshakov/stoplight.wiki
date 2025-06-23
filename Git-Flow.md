@@ -48,7 +48,7 @@ This document explains the branching strategy and workflow used in the Stoplight
    - Delete the release branch
 
 ### Hotfixes
-When critical bugs are found in production that need immediate fixes:
+When critical bugs are found in the latest release that need immediate fixes:
 
 1. Create a hotfix branch from `main`: `git checkout -b hotfix/v1.2.4 main`
 2. Make the necessary fixes on the hotfix branch
